@@ -4,7 +4,7 @@
 C#.
 
 ### Description:
-Simple console program that takes the files from different folders and lists them in a single folder.
+Simple console program that copies files from different folders and lists them in a single folder.
 
 Usage: drag and drop the root folder into the executable.
 
